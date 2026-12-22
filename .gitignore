@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+
+# Environment & secrets
+.env
+
+# Test run outputs & local APKs
+runs/
+apks/
+*.apk
+
+# IDE
+.vscode/
+.idea/
